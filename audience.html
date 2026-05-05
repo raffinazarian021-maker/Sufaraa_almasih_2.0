@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>شاشة الجمهور - سفراء المسيح</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="audience-clean-body">
+  <main class="audience-clean-shell">
+    <header class="audience-clean-header">
+      <section class="audience-clean-brand" aria-label="هوية المسابقة">
+        <img src="logo.png" alt="شعار سفراء المسيح">
+        <div>
+          <strong>سفراء المسيح</strong>
+          <span>نحيا بالكلمة... ونشهد للحق</span>
+        </div>
+      </section>
+      <nav class="audience-clean-controls" aria-label="أزرار العرض">
+        <button data-mode="live" onclick="setDisplayMode('live')">النتائج المباشرة</button>
+        <button data-mode="general" onclick="setDisplayMode('general')">النتائج العامة</button>
+        <button data-mode="stage3" onclick="setDisplayMode('stage3')">المرحلة الثالثة</button>
+        <button data-mode="stage4" onclick="setDisplayMode('stage4')">المرحلة الرابعة</button>
+        <button id="soundToggle" onclick="toggleAudienceSound()">🔊 الصوت</button>
+        <button onclick="toggleDisplayFullscreen()">⛶ ملء الشاشة</button>
+      </nav>
+    </header>
+    <section id="audienceDisplayContent" class="audience-clean-content">
+      <div class="audience-clean-idle"><h2>جاري تحميل شاشة الجمهور...</h2></div>
+    </section>
+  </main>
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+  <script src="firebase-init.js"></script>
+  <script src="data.js"></script>
+  <script src="audience-script.js"></script>
+</body>
+</html>
